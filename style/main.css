@@ -1,0 +1,291 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Nunito", sans-serif;
+}
+
+body {
+  background: #fafafa;
+  color: #333;
+}
+
+/* ===== Header ===== */
+.hero-text-title {
+  background: #E2852E;
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+}
+
+.hero-text-title h1 {
+  font-size: 36px;
+}
+
+/* ===== Navbar ===== */
+nav {
+  background: #f59c49;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 18px;
+  transition: 0.3s;
+  font-size: 20px;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  height: 350px;
+  background: url("https://img.sanishtech.com/u/55a1fff7bbeeadf22670961c2a76ef31.jpg") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  color: white;
+  font-size: 40px;
+  text-shadow: 2px 2px 5px black;
+}
+
+/* ===== About Section ===== */
+.hero-text-1 {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.hero-text-1 h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.hero-text-1 p {
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* ===== Layanan Section ===== */
+.container {
+  padding: 60px 20px;
+  background: #f3f3f3;
+}
+
+.container h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service {
+  background: white;
+  padding: 25px;
+  width: 280px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+}
+
+.service:hover {
+  transform: translateY(-5px);
+  -webkit-transform: translateY(-5px);
+  -moz-transform: translateY(-5px);
+  -ms-transform: translateY(-5px);
+  -o-transform: translateY(-5px);
+}
+
+.service h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.service ul li {
+  margin-left: 20px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* ===== Lokasi Section ===== */
+#lokasi {
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+#lokasi .hero-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#lokasi h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+#lokasi iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.20);
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+}
+
+/* ===== Kontak / Form Section ===== */
+#kontak {
+  padding: 60px 20px;
+  background: #f3f3f3;
+}
+
+.form {
+  max-width: 450px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+}
+
+form h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.2s;
+  -webkit-transition: 0.2s;
+  -moz-transition: 0.2s;
+  -ms-transition: 0.2s;
+  -o-transition: 0.2s;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #333;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #111;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+
+form button:hover {
+  background: #444;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  nav a {
+    margin: 0 8px;
+    font-size: 16px;
+  }
+
+  .services {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .service {
+    width: 90%;
+  }
+}
+.btn-wa {
+  list-style: none;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: green;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  font-size: 30px;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  justify-content: center;
+  display: flex;
+  margin-bottom: 20px;
+  -webkit-border-radius: 15px;
+  -moz-border-radius: 15px;
+  -ms-border-radius: 15px;
+  -o-border-radius: 15px;
+}
+
+.btn-wa:hover {
+  background-color: red;
+}
